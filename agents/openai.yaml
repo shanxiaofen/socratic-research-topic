@@ -1,0 +1,4 @@
+interface:
+  display_name: "苏格拉底式科研选题"
+  short_description: "通过澄清概念、检验假设与反例追问，将研究兴趣收敛为可研究的论文问题"
+  default_prompt: "请用 $socratic-research-topic 帮我选论文题目，从我的想法出发，一次追问一个关键问题，并根据我的回答逐步修正。"
